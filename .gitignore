@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.ipynb_checkpoints
+
+# HuggingFace Cache and Local Models
+models/
+
+# Application Uploads and Outputs
+uploads/*
+!uploads/.gitkeep
+summaries/*
+!summaries/.gitkeep
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
